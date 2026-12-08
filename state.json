@@ -2,19 +2,19 @@
   "meta": {
     "consecutive_failures": 0,
     "failure_alert_sent": false,
-    "heartbeat_sent_date": "2026-12-07",
+    "heartbeat_sent_date": "2026-12-08",
     "last_errors": [],
-    "last_run_at": "2026-12-08T05:01:07+00:00",
+    "last_run_at": "2026-12-08T18:23:55+00:00",
     "recent_runs": [
-      "2026-12-07T15:19:13+00:00",
-      "2026-12-08T05:01:07+00:00"
+      "2026-12-08T05:01:07+00:00",
+      "2026-12-08T18:23:55+00:00"
     ]
   },
   "version": 1,
   "watches": {
     "Осака 03.04–04.04": {
-      "last_check_price": 92745,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 75336,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 69540,
       "min_ever": {
@@ -31,7 +31,7 @@
     },
     "Осака 12.03–14.03": {
       "last_check_price": 95134,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 56285,
       "min_ever": {
@@ -48,7 +48,7 @@
     },
     "Осака 15.03–19.03": {
       "last_check_price": 71822,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 56424,
       "min_ever": {
@@ -65,7 +65,7 @@
     },
     "Осака 20.03–21.03": {
       "last_check_price": 90732,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-24T15:56:28+00:00",
       "last_notified_price": 65237,
       "min_ever": {
@@ -82,7 +82,7 @@
     },
     "Осака 22.03–26.03": {
       "last_check_price": 82382,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 64719,
       "min_ever": {
@@ -98,17 +98,17 @@
       "status": "active"
     },
     "Осака 27.03–28.03": {
-      "last_check_price": 90891,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
-      "last_notified_at": "2026-11-19T20:36:11+00:00",
-      "last_notified_price": 76574,
+      "last_check_price": 71654,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
+      "last_notified_at": "2026-12-08T18:23:55+00:00",
+      "last_notified_price": 71654,
       "min_ever": {
-        "airline": "MU",
+        "airline": "CZ",
         "departure_date": "2027-03-28",
-        "flight_number": "6020",
-        "found_at": "2026-11-21T03:12:26+00:00",
-        "price": 75536,
-        "return_date": "2027-04-09"
+        "flight_number": "8004",
+        "found_at": "2026-12-08T18:23:55+00:00",
+        "price": 71654,
+        "return_date": "2027-04-12"
       },
       "params_hash": "5224c7a9af0f7359",
       "started_at": "2026-09-28T14:25:45+00:00",
@@ -116,7 +116,7 @@
     },
     "Осака 29.03–02.04": {
       "last_check_price": 83140,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-03T11:39:16+00:00",
       "last_notified_price": 69525,
       "min_ever": {
@@ -149,8 +149,8 @@
       "status": "active"
     },
     "Токио 03.04–04.04": {
-      "last_check_price": 71602,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 71931,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-24T10:59:02+00:00",
       "last_notified_price": 70446,
       "min_ever": {
@@ -166,8 +166,8 @@
       "status": "active"
     },
     "Токио 05.04–09.04": {
-      "last_check_price": 68932,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 71472,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-27T14:31:02+00:00",
       "last_notified_price": 55641,
       "min_ever": {
@@ -183,8 +183,8 @@
       "status": "active"
     },
     "Токио 10.04–11.04": {
-      "last_check_price": 76550,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 75155,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-27T14:31:02+00:00",
       "last_notified_price": 55705,
       "min_ever": {
@@ -200,8 +200,8 @@
       "status": "active"
     },
     "Токио 12.03–14.03": {
-      "last_check_price": 71600,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 73308,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-21T13:48:15+00:00",
       "last_notified_price": 60453,
       "min_ever": {
@@ -217,8 +217,8 @@
       "status": "active"
     },
     "Токио 15.03–19.03": {
-      "last_check_price": 71608,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 71820,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-18T18:38:29+00:00",
       "last_notified_price": 61084,
       "min_ever": {
@@ -234,8 +234,8 @@
       "status": "active"
     },
     "Токио 20.03–21.03": {
-      "last_check_price": 78343,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 78782,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-20T17:09:46+00:00",
       "last_notified_price": 66687,
       "min_ever": {
@@ -251,8 +251,8 @@
       "status": "active"
     },
     "Токио 22.03–26.03": {
-      "last_check_price": 73043,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 72511,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-20T21:37:04+00:00",
       "last_notified_price": 62827,
       "min_ever": {
@@ -268,8 +268,8 @@
       "status": "active"
     },
     "Токио 27.03–28.03": {
-      "last_check_price": 78335,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 78479,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-12-03T16:34:01+00:00",
       "last_notified_price": 72005,
       "min_ever": {
@@ -285,8 +285,8 @@
       "status": "active"
     },
     "Токио 29.03–02.04": {
-      "last_check_price": 71601,
-      "last_checked_at": "2026-12-08T05:01:07+00:00",
+      "last_check_price": 71538,
+      "last_checked_at": "2026-12-08T18:23:55+00:00",
       "last_notified_at": "2026-10-25T20:50:29+00:00",
       "last_notified_price": 64537,
       "min_ever": {
