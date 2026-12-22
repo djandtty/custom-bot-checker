@@ -4,18 +4,19 @@
     "failure_alert_sent": false,
     "heartbeat_sent_date": "2026-12-22",
     "last_errors": [],
-    "last_run_at": "2026-12-22T15:52:30+00:00",
+    "last_run_at": "2026-12-22T21:27:49+00:00",
     "recent_runs": [
       "2026-12-21T23:00:16+00:00",
       "2026-12-22T06:43:02+00:00",
-      "2026-12-22T15:52:30+00:00"
+      "2026-12-22T15:52:30+00:00",
+      "2026-12-22T21:27:49+00:00"
     ]
   },
   "version": 1,
   "watches": {
     "Осака 03.04–04.04": {
       "last_check_price": 75489,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 69540,
       "min_ever": {
@@ -31,8 +32,8 @@
       "status": "active"
     },
     "Осака 12.03–14.03": {
-      "last_check_price": 70969,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 79333,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 56285,
       "min_ever": {
@@ -48,8 +49,8 @@
       "status": "active"
     },
     "Осака 15.03–19.03": {
-      "last_check_price": 79964,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 80128,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 56424,
       "min_ever": {
@@ -65,8 +66,8 @@
       "status": "active"
     },
     "Осака 20.03–21.03": {
-      "last_check_price": 102312,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 102317,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-24T15:56:28+00:00",
       "last_notified_price": 65237,
       "min_ever": {
@@ -82,8 +83,8 @@
       "status": "active"
     },
     "Осака 22.03–26.03": {
-      "last_check_price": 82131,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 82163,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-21T07:39:11+00:00",
       "last_notified_price": 64719,
       "min_ever": {
@@ -100,7 +101,7 @@
     },
     "Осака 27.03–28.03": {
       "last_check_price": 89339,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-12-08T18:23:55+00:00",
       "last_notified_price": 71654,
       "min_ever": {
@@ -116,8 +117,8 @@
       "status": "active"
     },
     "Осака 29.03–02.04": {
-      "last_check_price": 73561,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 81729,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-03T11:39:16+00:00",
       "last_notified_price": 69525,
       "min_ever": {
@@ -151,7 +152,7 @@
     },
     "Токио 03.04–04.04": {
       "last_check_price": 71546,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-24T10:59:02+00:00",
       "last_notified_price": 70446,
       "min_ever": {
@@ -167,8 +168,8 @@
       "status": "active"
     },
     "Токио 05.04–09.04": {
-      "last_check_price": 64864,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 64199,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-27T14:31:02+00:00",
       "last_notified_price": 55641,
       "min_ever": {
@@ -184,8 +185,8 @@
       "status": "active"
     },
     "Токио 10.04–11.04": {
-      "last_check_price": 79122,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 75023,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-27T14:31:02+00:00",
       "last_notified_price": 55705,
       "min_ever": {
@@ -201,8 +202,8 @@
       "status": "active"
     },
     "Токио 12.03–14.03": {
-      "last_check_price": 72061,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 71583,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-21T13:48:15+00:00",
       "last_notified_price": 60453,
       "min_ever": {
@@ -218,8 +219,8 @@
       "status": "active"
     },
     "Токио 15.03–19.03": {
-      "last_check_price": 71554,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 71917,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-18T18:38:29+00:00",
       "last_notified_price": 61084,
       "min_ever": {
@@ -236,7 +237,7 @@
     },
     "Токио 20.03–21.03": {
       "last_check_price": 72002,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-20T17:09:46+00:00",
       "last_notified_price": 66687,
       "min_ever": {
@@ -252,8 +253,8 @@
       "status": "active"
     },
     "Токио 22.03–26.03": {
-      "last_check_price": 71999,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 72147,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-20T21:37:04+00:00",
       "last_notified_price": 62827,
       "min_ever": {
@@ -269,8 +270,8 @@
       "status": "active"
     },
     "Токио 27.03–28.03": {
-      "last_check_price": 75638,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 75848,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-12-03T16:34:01+00:00",
       "last_notified_price": 72005,
       "min_ever": {
@@ -286,8 +287,8 @@
       "status": "active"
     },
     "Токио 29.03–02.04": {
-      "last_check_price": 67079,
-      "last_checked_at": "2026-12-22T15:52:30+00:00",
+      "last_check_price": 67217,
+      "last_checked_at": "2026-12-22T21:27:49+00:00",
       "last_notified_at": "2026-10-25T20:50:29+00:00",
       "last_notified_price": 64537,
       "min_ever": {
